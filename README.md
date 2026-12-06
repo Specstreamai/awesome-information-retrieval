@@ -114,6 +114,7 @@ Please feel free to send me [pull requests](https://github.com/harpribot/awesome
 - [CMU List](http://boston.lti.cs.cmu.edu/callan/Data/#DIR)
 - [Stanford List](http://nlp.stanford.edu/IR-book/html/htmledition/standard-test-collections-1.html)
 - [University of Tennesse Knoxville](http://web.eecs.utk.edu/research/lsi/corpa.html)
+- [SpecStream](https://specstream.ai): Live web search and page extraction API with citation lineage and 3.25M+ structured datasets.
 
 ## Talks
 #### Technical Talks
